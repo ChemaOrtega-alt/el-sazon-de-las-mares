@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>El Sazón de las Mares • Bacalao Navideño</title>
 
+  <!-- Vista previa al compartir en WhatsApp y redes sociales -->
+  <meta property="og:title" content="El Sazón de las Mares • Bacalao Navideño" />
+  <meta property="og:description" content="Tradición casera para tus fiestas decembrinas. Pedidos únicamente hasta el 15 de Diciembre." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/ChemaOrtega-alt/el-sazon-de-las-mares/main/bacalao.jpeg" />
+  <meta property="og:type" content="website" />
+
   <!-- Google Fonts: Playfair Display y Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,7 +44,7 @@
 </head>
 <body class="bg-parchment text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-gold/30">
 
-  <!-- 1. Barra superior fija (sticky) en rojo navideño con borde dorado inferior -->
+  <!-- 1. Barra superior fija -->
   <div class="sticky top-0 z-40 w-full bg-crimson text-white border-b-2 border-gold shadow-sm">
     <div class="max-w-xl mx-auto px-4 py-2 text-center">
       <p class="text-xs sm:text-sm font-bold tracking-wider uppercase">
@@ -50,7 +56,7 @@
   <!-- Contenedor principal centrado -->
   <main class="flex-1 w-full max-w-xl mx-auto px-4 py-6 sm:py-8 space-y-6">
 
-    <!-- 2. Encabezado limpio -->
+    <!-- 2. Encabezado -->
     <header class="text-center space-y-2 pt-1">
       <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-goldLight/80 border border-gold/40">
         <span class="text-[11px] font-bold tracking-[0.18em] text-crimson uppercase">
@@ -82,19 +88,19 @@
       <div id="bacalao-frame" class="relative w-full aspect-[4/3] sm:aspect-[16/11] rounded-2xl overflow-hidden border border-gold/40 bg-stone-100 shadow-sm">
         <img
           id="bacalao-img"
-          src="bacalao.jpeg"
+          src="https://raw.githubusercontent.com/ChemaOrtega-alt/el-sazon-de-las-mares/main/bacalao.jpeg"
           alt="Bacalao Navideño en cazuela de barro - El Sazón de las Mares"
           class="w-full h-full object-cover object-center"
         />
 
-        <!-- Respaldo elegante oculto por defecto en caso de que Bacalao.jpeg no esté en la carpeta -->
+        <!-- Respaldo oculto por defecto -->
         <div id="bacalao-fallback" class="hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-goldLight/35">
           <svg class="w-10 h-10 text-crimson/70 mb-2" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
           </svg>
           <p class="text-sm font-semibold text-ink">Bacalao Navideño • El Sazón de las Mares</p>
           <p class="text-xs text-ink/70 mt-1 max-w-xs">
-            Asegúrate de colocar el archivo <span class="font-mono font-semibold text-crimson">bacalao.jpeg</span> en la misma carpeta que esta página.
+            No se pudo cargar la fotografía en este momento.
           </p>
         </div>
       </div>
@@ -105,7 +111,7 @@
       </p>
     </section>
 
-    <!-- 4. Segundo bloque de tamaño moderado y equilibrado: Aviso de fecha límite -->
+    <!-- 4. Segundo bloque: Aviso moderado de fecha límite -->
     <section aria-label="Fecha límite para pedidos" class="rounded-2xl bg-crimson text-white border-2 border-gold shadow-sm p-4 sm:p-5">
       <div class="flex items-start sm:items-center gap-3.5">
         <div class="shrink-0 w-11 h-11 rounded-xl bg-white/15 border border-gold/60 flex items-center justify-center text-gold" aria-hidden="true">
@@ -155,7 +161,6 @@
               </p>
             </div>
 
-            <!-- Botón discreto para copiar número -->
             <button
               type="button"
               data-copy="4643017998"
@@ -170,7 +175,6 @@
             </button>
           </div>
 
-          <!-- Botón verde principal de WhatsApp -->
           <a
             href="https://wa.me/524643017998?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%20Bacalao%20Navide%C3%B1o%20de%20El%20Saz%C3%B3n%20de%20las%20Mares."
             target="_blank"
@@ -196,7 +200,6 @@
               </p>
             </div>
 
-            <!-- Botón discreto para copiar número -->
             <button
               type="button"
               data-copy="4641371174"
@@ -211,7 +214,6 @@
             </button>
           </div>
 
-          <!-- Botón verde principal de WhatsApp -->
           <a
             href="https://wa.me/524641371174?text=Hola%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido%20de%20Bacalao%20Navide%C3%B1o%20de%20El%20Saz%C3%B3n%20de%20las%20Mares."
             target="_blank"
@@ -229,29 +231,41 @@
 
   </main>
 
-  <!-- 6. Pie de página discreto -->
+  <!-- 6. Pie de página -->
   <footer class="w-full border-t border-gold/30 py-5 px-4 text-center">
     <p class="text-xs sm:text-sm text-ink/70 font-medium">
       Salamanca, Gto. • Hecho con amor para tu mesa • ¡Felices Fiestas! 🎄
     </p>
   </footer>
 
-  <!-- Lógica de interacción: manejo limpio de error de imagen y copiado de números -->
+  <!-- Lógica de respaldo de imagen y copiado de números -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      // Manejo limpio de carga de imagen sin atributos inline
       const bacalaoImg = document.getElementById('bacalao-img');
       const bacalaoFallback = document.getElementById('bacalao-fallback');
+      let triedLocal = false;
 
-      if (bacalaoImg && bacalaoFallback) {
-        bacalaoImg.addEventListener('error', () => {
+      const handleImageError = () => {
+        if (!triedLocal && bacalaoImg) {
+          triedLocal = true;
+          bacalaoImg.src = './bacalao.jpeg';
+          return;
+        }
+        if (bacalaoImg && bacalaoFallback) {
           bacalaoImg.classList.add('hidden');
           bacalaoFallback.classList.remove('hidden');
           bacalaoFallback.classList.add('flex');
-        });
+        }
+      };
+
+      if (bacalaoImg && bacalaoFallback) {
+        if (bacalaoImg.complete && bacalaoImg.naturalWidth === 0) {
+          handleImageError();
+        } else {
+          bacalaoImg.addEventListener('error', handleImageError);
+        }
       }
 
-      // Copiar números telefónicos al portapapeles con feedback visual
       const copyButtons = document.querySelectorAll('.copy-btn');
       copyButtons.forEach((btn) => {
         btn.addEventListener('click', () => {
